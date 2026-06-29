@@ -1,0 +1,21 @@
+{
+  "name": "@aistandardsio/design-system",
+  "version": "0.1.0",
+  "description": "Design tokens and brand configuration for AIStandardsIO",
+  "main": "design-system.json",
+  "exports": {
+    ".": "./design-system.json",
+    "./design-system.json": "./design-system.json"
+  },
+  "files": ["design-system.json"],
+  "scripts": {
+    "lint": "ajv validate --spec=draft2020 --strict=false -s node_modules/@plexusone/design-system-spec/schema/design-system.schema.json -d design-system.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aistandardsio/aistandardsio-design-system.git"
+  },
+  "keywords": ["design-system", "design-tokens", "aistandardsio", "ai-standards"],
+  "author": "AIStandardsIO",
+  "license": "MIT"
+}
