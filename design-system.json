@@ -1,0 +1,266 @@
+{
+  "$schema": "https://plexusone.dev/design-system-spec/v1/schema.json",
+  "meta": {
+    "name": "AIStandardsIO",
+    "version": "0.1.0",
+    "description": "Design system for AIStandardsIO - AI Standards and Protocols",
+    "repository": "https://github.com/aistandardsio/aistandardsio-design-system",
+    "documentation": "https://aistandards.io"
+  },
+  "foundations": {
+    "colors": [
+      {
+        "id": "bg",
+        "value": "#0a0a0f",
+        "semantic": "background",
+        "usage": "Primary dark TRON-style background"
+      },
+      {
+        "id": "bg-card",
+        "value": "#12121a",
+        "semantic": "background-secondary",
+        "usage": "Card backgrounds"
+      },
+      {
+        "id": "bg-code",
+        "value": "#1a1a25",
+        "semantic": "background-tertiary",
+        "usage": "Code blocks, elevated surfaces"
+      },
+      {
+        "id": "border",
+        "value": "#1e1e2e",
+        "semantic": "border",
+        "usage": "Default borders"
+      },
+      {
+        "id": "border-hover",
+        "value": "#2e2e42",
+        "semantic": "border-hover",
+        "usage": "Hover state borders"
+      },
+      {
+        "id": "human",
+        "value": "#00d4ff",
+        "semantic": "identity-human",
+        "usage": "Human users and principals (cyan)"
+      },
+      {
+        "id": "agent",
+        "value": "#ff6b00",
+        "semantic": "identity-agent",
+        "usage": "Non-deterministic LLM workloads (orange)"
+      },
+      {
+        "id": "workload",
+        "value": "#a855f7",
+        "semantic": "identity-workload",
+        "usage": "Deterministic apps and services (purple)"
+      },
+      {
+        "id": "accent",
+        "value": "#ff6b00",
+        "semantic": "accent",
+        "usage": "Primary accent (agent orange)"
+      },
+      {
+        "id": "accent-hover",
+        "value": "#e05800",
+        "semantic": "accent-hover",
+        "usage": "Accent hover state"
+      },
+      {
+        "id": "text",
+        "value": "#e4e4ed",
+        "semantic": "text",
+        "usage": "Primary text"
+      },
+      {
+        "id": "text-muted",
+        "value": "#8888a0",
+        "semantic": "text-muted",
+        "usage": "Secondary text"
+      },
+      {
+        "id": "text-dim",
+        "value": "#55556a",
+        "semantic": "text-dim",
+        "usage": "Tertiary text, disabled"
+      },
+      {
+        "id": "status-draft",
+        "value": "#8888a0",
+        "semantic": "status-draft",
+        "usage": "Draft status indicator"
+      },
+      {
+        "id": "status-proposed",
+        "value": "#fbbf24",
+        "semantic": "status-proposed",
+        "usage": "Proposed status indicator"
+      },
+      {
+        "id": "status-adopted",
+        "value": "#4ade80",
+        "semantic": "status-adopted",
+        "usage": "Adopted status indicator"
+      }
+    ],
+    "typography": {
+      "fontFamilies": [
+        {
+          "id": "sans",
+          "value": "Inter, system-ui, sans-serif",
+          "usage": "Body text"
+        },
+        {
+          "id": "mono",
+          "value": "JetBrains Mono, ui-monospace, monospace",
+          "usage": "Code, headings, display text"
+        },
+        {
+          "id": "display",
+          "value": "JetBrains Mono, ui-monospace, monospace",
+          "usage": "Headlines, titles"
+        }
+      ],
+      "fontSizes": [
+        { "id": "xs", "value": "0.75rem" },
+        { "id": "sm", "value": "0.875rem" },
+        { "id": "base", "value": "1rem" },
+        { "id": "lg", "value": "1.125rem" },
+        { "id": "xl", "value": "1.25rem" },
+        { "id": "2xl", "value": "1.5rem" },
+        { "id": "3xl", "value": "1.875rem" },
+        { "id": "4xl", "value": "2.25rem" }
+      ],
+      "fontWeights": [
+        { "id": "normal", "value": 400 },
+        { "id": "medium", "value": 500 },
+        { "id": "semibold", "value": 600 },
+        { "id": "bold", "value": 700 }
+      ],
+      "lineHeights": [
+        { "id": "tight", "value": "1.25" },
+        { "id": "normal", "value": "1.5" },
+        { "id": "relaxed", "value": "1.625" }
+      ]
+    },
+    "spacing": {
+      "baseUnit": "0.25rem",
+      "scale": [
+        { "id": "0", "value": "0" },
+        { "id": "1", "value": "0.25rem" },
+        { "id": "2", "value": "0.5rem" },
+        { "id": "4", "value": "1rem" },
+        { "id": "6", "value": "1.5rem" },
+        { "id": "8", "value": "2rem" },
+        { "id": "12", "value": "3rem" },
+        { "id": "16", "value": "4rem" }
+      ]
+    },
+    "borderRadius": [
+      { "id": "none", "value": "0" },
+      { "id": "sm", "value": "0.125rem" },
+      { "id": "default", "value": "0.25rem" },
+      { "id": "md", "value": "0.375rem" },
+      { "id": "lg", "value": "0.5rem" },
+      { "id": "xl", "value": "0.75rem" },
+      { "id": "full", "value": "9999px" }
+    ]
+  },
+  "brand": {
+    "identity": {
+      "name": "AIStandardsIO",
+      "tagline": "Open Standards for AI Systems",
+      "mission": "Defining interoperability standards for AI agents, identity, and workloads",
+      "domain": "aistandards.io",
+      "social": {
+        "github": "https://github.com/aistandardsio"
+      }
+    },
+    "logos": {
+      "primary": {
+        "description": "AIStandardsIO wordmark",
+        "variants": {
+          "dark": { "svg": "assets/wordmark-dark.svg", "usage": "On light backgrounds" },
+          "light": { "svg": "assets/wordmark-light.svg", "usage": "On dark backgrounds" }
+        },
+        "minWidth": "200px",
+        "clearSpace": "1em"
+      },
+      "icon": {
+        "description": "AI Standards icon",
+        "svg": "assets/icon.svg",
+        "favicon": "assets/favicon.svg",
+        "design": {
+          "background": "#0a0a0f",
+          "foreground": "#ff6b00",
+          "cornerRadius": "6px"
+        }
+      }
+    },
+    "navigation": {
+      "brand": {
+        "name": "AIStandardsIO",
+        "href": "https://aistandards.io"
+      },
+      "baseUrl": "https://aistandards.io",
+      "links": [
+        { "id": "standards", "label": "Standards", "href": "/standards" },
+        { "id": "protocols", "label": "Protocols", "href": "/protocols" },
+        { "id": "docs", "label": "Docs", "href": "/docs" }
+      ],
+      "dropdowns": [
+        {
+          "id": "categories",
+          "label": "Categories",
+          "items": [
+            { "id": "agent", "label": "Agent Standards", "href": "/standards?category=agent", "description": "Non-deterministic LLM workloads" },
+            { "id": "identity", "label": "Identity Standards", "href": "/standards?category=identity", "description": "Human users and principals" },
+            { "id": "general", "label": "General Standards", "href": "/standards?category=general", "description": "Deterministic apps and services" }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "github",
+          "label": "GitHub",
+          "href": "https://github.com/aistandardsio",
+          "icon": "github",
+          "external": true
+        }
+      ]
+    },
+    "colorCombinations": [
+      {
+        "name": "TRON Dark",
+        "description": "Primary dark background with orange accent",
+        "background": "bg",
+        "text": "text",
+        "accent": "agent"
+      },
+      {
+        "name": "Human Category",
+        "description": "Cyan-tinted for human/identity content",
+        "background": "bg-card",
+        "text": "text",
+        "accent": "human"
+      },
+      {
+        "name": "Agent Category",
+        "description": "Orange-tinted for agent content",
+        "background": "bg-card",
+        "text": "text",
+        "accent": "agent"
+      },
+      {
+        "name": "Workload Category",
+        "description": "Purple-tinted for workload content",
+        "background": "bg-card",
+        "text": "text",
+        "accent": "workload"
+      }
+    ]
+  }
+}
